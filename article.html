@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Power of Purposeful Design - Amna Rajab Ali</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .article-hero {
+            padding: 160px 0 80px;
+            background: var(--light-grey);
+            text-align: center;
+        }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .article-category {
+            background: var(--white);
+            color: var(--navy-blue);
+            font-weight: 700;
+            font-size: 13px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .article-date {
+            color: var(--text-secondary);
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .article-title {
+            font-size: 48px;
+            font-family: var(--font-heading);
+            color: var(--navy-blue);
+            max-width: 900px;
+            margin: 0 auto 30px;
+            line-height: 1.2;
+        }
+        .article-cover img {
+            width: 100%;
+            max-width: 1000px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            margin-bottom: -100px;
+            height: 500px;
+            object-fit: cover;
+        }
+        .article-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 160px 20px 80px;
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+        .article-content h2 {
+            font-size: 32px;
+            color: var(--text-primary);
+            margin: 40px 0 20px;
+        }
+        .article-content p {
+            margin-bottom: 24px;
+            font-size: 17px;
+        }
+        .article-content blockquote {
+            border-left: 4px solid var(--navy-blue);
+            padding-left: 20px;
+            margin: 40px 0;
+            font-size: 24px;
+            font-family: var(--font-heading);
+            color: var(--navy-blue);
+            font-style: italic;
+        }
+        .article-author-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 30px;
+            background: var(--light-grey);
+            border-radius: 16px;
+            margin-top: 60px;
+        }
+        .author-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .author-info h4 {
+            font-size: 20px;
+            color: var(--text-primary);
+            margin-bottom: 5px;
+        }
+        .author-info p {
+            font-size: 15px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar animate-fade">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">AmnaCreatives</a>
+            <ul class="nav-links">
+                <li><a href="index.html#projects">Work</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#blog">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Hero -->
+    <section class="article-hero reveal">
+        <div class="container text-center">
+            <div class="article-meta">
+                <span class="article-category">UI/UX Design</span>
+                <span class="article-date">March 26, 2026</span>
+            </div>
+            <h1 class="article-title">The Power of Purposeful Design in Modern Web Development</h1>
+            
+            <div class="article-cover">
+                <img src="images/web-cover.jpg" alt="Purposeful Design Article Cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <main class="article-content">
+        <p>In today's fast-paced digital landscape, launching a beautiful website is no longer enough to capture and retain user attention. We are bombarded with incredible aesthetics daily, leading to digital fatigue. What stands out now isn't just how a product looks, but how it <strong>feels</strong> and <em>functions</em>.</p>
+        
+        <p>This is where purposeful design comes into play. Purposeful design is the intersection of high-converting functionality, soulful storytelling, and crystal-clear user journeys.</p>
+
+        <h2>Beyond Core Aesthetics</h2>
+        <p>Creating a visually appealing website—complete with modern glassmorphism, responsive grids, and crisp typography—is an essential baseline. However, if those beautiful elements do not serve the ultimate goal of the platform (whether it's selling a service, conveying a story, or booking a consultation), they become distracting noise rather than supporting assets.</p>
+
+        <blockquote>
+            "Good design is obvious. Great design is transparent and purposeful."
+        </blockquote>
+
+        <p>When I construct a digital experience for a brand, I always start with storytelling. Before touching a single line of CSS or designing a component in Figma, I ask: What is the narrative we are trying to convey? Is it a bold, energetic startup looking to disrupt an industry, or an elegant, modest creator aiming for high-end professionalism?</p>
+
+        <h2>The Three Pillars of Purposeful UI/UX</h2>
+        <p>To ensure my designs remain impactful, I rely on three core pillars:</p>
+        <ol style="margin-bottom: 24px; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; color: var(--text-secondary);">
+            <li><strong>Clarity Above All:</strong> If a user cannot find what they need in three seconds, the design has failed. Navigation must be intuitive, and calls-to-action (CTAs) must be decisive.</li>
+            <li><strong>Emotional Resonance:</strong> Colors, micro-interactions, and imagery should evoke the specific emotion tied to the brand's core values.</li>
+            <li><strong>Frictionless Functionality:</strong> Broken forms, slow loading times, or confusing layouts destroy trust instantly. A purposeful design anticipates the user's journey and clears obstacles before they arise.</li>
+        </ol>
+
+        <p>Integrating these pillars transforms a generic website into a powerful, automated asset that actively builds relationships with its visitors.</p>
+
+        <div class="article-author-card">
+            <img src="images/about-me.jpg" alt="Amna Rajab Ali" class="author-img">
+            <div class="author-info">
+                <h4>Written by Amna Rajab Ali</h4>
+                <p>Creative Storyteller, Digital Designer, and Developer helping brands bridge the gap between narrative and technology.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: var(--text-primary); color: var(--white); border: none; padding: 40px 0;">
+        <div class="container footer-content" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <div class="footer-left">
+                <a href="index.html" class="logo footer-logo" style="color: var(--white); font-size: 24px;">AmnaCreatives</a>
+                <p style="color: rgba(255,255,255,0.6); margin-top: 10px; font-size: 14px;">&copy; 2026 Amna Rajab Ali – All Rights Reserved</p>
+            </div>
+            <div class="footer-links" style="display: flex; gap: 20px;">
+                <a href="index.html#home" style="color: var(--white); font-size: 15px;">Home</a>
+                <a href="index.html#services" style="color: var(--white); font-size: 15px;">Services & Projects</a>
+                <a href="index.html#contact" style="color: var(--white); font-size: 15px;">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>

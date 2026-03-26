@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">AmnaCreatives</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Back to Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Detail Hero -->
+    <header class="detail-hero">
+        <div class="container reveal">
+            <h1 class="hero-title" id="dynamic-service-title">Service Title</h1>
+            <p class="hero-subtitle" id="dynamic-service-desc">Service Description</p>
+            <div class="service-price" id="dynamic-service-price">PKR ---</div>
+        </div>
+    </header>
+
+    <!-- Booking Form Section -->
+    <section class="section-padding">
+        <div class="container reveal">
+            <div class="booking-card glassmorphism" style="max-width: 700px; margin: 0 auto;">
+                <h3 class="section-title" style="font-size: 32px">Book This Service</h3>
+                <p class="section-subtitle" style="margin-left: 0;">Fill out the brief to get started right away.</p>
+                
+                <form action="#" method="POST" onsubmit="return handleFormSubmission(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service-select">Selected Service</label>
+                        <input type="text" id="service-select" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="brief">Project Brief</label>
+                        <textarea id="brief" rows="5" required placeholder="Tell me about your vision, deadline, and requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Booking Request</button>
+                    <p id="form-success" style="display:none; color: green; margin-top: 15px; font-weight: 600;">Booking request sent! Amna will review your brief and get back to you.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: var(--text-primary); color: var(--white); border: none;">
+        <div class="container footer-content" style="padding: 40px 0;">
+            <div class="footer-left">
+                <a href="index.html" class="logo footer-logo" style="color: var(--white);">AmnaCreatives</a>
+                <p style="color: rgba(255,255,255,0.6);">&copy; 2026 Amna Rajab Ali – All Rights Reserved</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#home" style="color: var(--white);">Home</a>
+                <a href="index.html#services" style="color: var(--white);">Services & Projects</a>
+                <a href="index.html#contact" style="color: var(--white);">Contact</a>
+            </div>
+            <a href="#top" class="back-to-top" style="color: var(--text-primary); background: var(--white);">↑ Top</a>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>

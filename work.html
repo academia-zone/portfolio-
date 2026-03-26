@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Project</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">AmnaCreatives</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#portfolio">Back to Portfolio</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <header class="detail-hero">
+        <div class="container reveal">
+            <span class="category-label" id="dynamic-work-category" style="margin-bottom: 20px;">Category</span>
+            <h1 class="hero-title" id="dynamic-work-title">Project Title</h1>
+        </div>
+    </header>
+
+    <!-- Project Details -->
+    <section class="section-padding bg-secondary" style="padding-top: 50px;">
+        <div class="container reveal">
+            <div class="detail-img-wrapper shadow-lg" style="max-width: 1000px; margin: 0 auto 50px; border-radius: 20px; overflow: hidden; border: 1px solid var(--border-color); background: var(--white);">
+                <img src="" id="dynamic-work-img" alt="Project Image" style="width:100%; height:auto; display: block;">
+            </div>
+            
+            <div style="max-width: 800px; margin: 0 auto; text-align: left; background: var(--white); padding: 50px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
+                <h3 class="section-title" style="font-size: 28px; margin-bottom: 20px; border-bottom: 2px solid var(--secondary-bg); padding-bottom: 15px;">Project Overview</h3>
+                <p id="dynamic-work-desc" style="font-size: 18px; line-height: 1.8; margin-bottom: 40px; color: var(--text-secondary);">Full description placeholder...</p>
+                
+                <h3 class="section-title" style="font-size: 28px; margin-bottom: 20px; border-bottom: 2px solid var(--secondary-bg); padding-bottom: 15px;">The Concept & Idea</h3>
+                <p id="dynamic-work-concept" style="font-size: 18px; line-height: 1.8; margin-bottom: 40px; color: var(--text-secondary);">Explanation of the idea or concept behind the work...</p>
+
+                <div style="margin-top: 50px; text-align: center; padding-top: 30px; border-top: 1px solid var(--border-color);">
+                    <p style="font-size: 20px; font-weight: 600; margin-bottom: 20px; color: var(--text-primary);">Ready to bring your vision to life?</p>
+                    <a href="index.html#contact" class="btn btn-primary">Start a Similar Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: var(--text-primary); color: var(--white); border: none;">
+        <div class="container footer-content" style="padding: 40px 0;">
+            <div class="footer-left">
+                <a href="index.html" class="logo footer-logo" style="color: var(--white);">AmnaCreatives</a>
+                <p style="color: rgba(255,255,255,0.6);">&copy; 2026 Amna Rajab Ali – All Rights Reserved</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#home" style="color: var(--white);">Home</a>
+                <a href="index.html#services" style="color: var(--white);">Services & Projects</a>
+                <a href="index.html#contact" style="color: var(--white);">Contact</a>
+            </div>
+            <a href="#top" class="back-to-top" style="color: var(--text-primary); background: var(--white);">↑ Top</a>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>

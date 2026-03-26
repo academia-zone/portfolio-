@@ -1,0 +1,13 @@
+To add your own images:
+
+1. Copy your `.jpg` or `.png` custom images into this folder.
+2. Rename your images to exactly match these names:
+   - "about-me.jpg" (For the image in the 'About Me' section)
+   - "work-1.jpg" (For the first portfolio item)
+   - "work-2.jpg" (For the second portfolio item)
+   - "work-3.jpg" (For the third portfolio item)
+   - "work-4.jpg" (For the fourth portfolio item)
+   - "work-5.jpg" (For the fifth portfolio item)
+   - "work-6.jpg" (For the sixth portfolio item)
+
+Make sure they are named exactly as above (and are `.jpg` files, or update the `.html`/`.js` code to match your extension). Once done, they will automatically appear on your website!
